@@ -6,13 +6,13 @@ This project demonstrates a modern documentation product landing page with respo
 
 ---
 
-## ?? Live Preview
+## Live Preview
 
 Open `index.html` in your browser to preview the page locally.
 
 ---
 
-## ? What’s Included
+## What's Included
 
 - Modern landing page layout with header, hero, features, enterprise, customer story, and footer sections
 - Responsive design with a clean card grid and full-width feature content
@@ -25,7 +25,7 @@ Open `index.html` in your browser to preview the page locally.
 
 ---
 
-## ??? Tech Stack
+## Tech Stack
 
 - **HTML5**
 - **CSS3**
@@ -35,15 +35,15 @@ Open `index.html` in your browser to preview the page locally.
 
 ---
 
-## ?? Project Structure
+## Project Structure
 
-- `index.html` — main landing page markup
-- `style.css` — global styling, theme variables, layout, and responsive visuals
-- `mintu-assests/` — image, video, and logo assets used by the page
+- `index.html` ï¿½ main landing page markup
+- `style.css` ï¿½ global styling, theme variables, layout, and responsive visuals
+- `mintu-assests/` ï¿½ image, video, and logo assets used by the page
 
 ---
 
-## ?? How to Use
+## How to Use
 
 1. Open `index.html` in a browser.
 2. Use the **Light mode / Dark mode** button in the top navigation to switch themes.
@@ -51,7 +51,7 @@ Open `index.html` in your browser to preview the page locally.
 
 ---
 
-## ?? Notes
+## Notes
 
 - The page is designed as a static UI clone and does not include a backend or form submission.
 - Video previews autoplay silently and loop for an immersive feature section.
@@ -59,7 +59,7 @@ Open `index.html` in your browser to preview the page locally.
 
 ---
 
-## ?? Improvements Added
+## Improvements Added
 
 - Light mode support with CSS custom properties
 - Persistent theme toggle using JavaScript
