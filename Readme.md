@@ -1,4 +1,4 @@
-# ?? Mintify UI
+# Mintify UI
 
 A polished landing page clone inspired by **Mintlify**, built with **HTML**, **CSS**, and a small JavaScript theme toggle.
 
